@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Warna langit, sama dengan warna atas splash screen,
+     supaya tidak ada layar putih sebelum Flutter tampil. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FF38BDF8" />
+        </shape>
+    </item>
+</layer-list>
